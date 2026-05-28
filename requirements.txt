@@ -1,0 +1,7 @@
+accelerate>=1.0.0
+diffsynth>=2.0.0
+peft>=0.13.0
+safetensors>=0.4.0
+sentencepiece>=0.2.0
+transformers>=4.51.0
+tqdm>=4.66.0

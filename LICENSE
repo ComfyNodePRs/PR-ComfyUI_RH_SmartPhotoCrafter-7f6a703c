@@ -1,0 +1,19 @@
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+
+SPDX-License-Identifier: CC-BY-NC-SA-4.0
+
+This RunningHub ComfyUI wrapper includes code adapted from:
+https://github.com/vivoCameraResearch/SmartPhotoCrafter
+
+The upstream SmartPhotoCrafter README states that all materials, including code,
+checkpoints, and demos, are made available under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International license.
+
+Full license text:
+https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+Summary:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+This license includes non-commercial and share-alike restrictions. Check the
+upstream project and model pages before commercial use or redistribution.

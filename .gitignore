@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+
+models/
+output/
+temp/
+*.ckpt
+*.pt
+*.pth
+*.safetensors

@@ -1,0 +1,27 @@
+[project]
+name = "ComfyUI_RH_SmartPhotoCrafter"
+description = "RunningHub ComfyUI nodes for SmartPhotoCrafter automatic photographic image editing."
+version = "260528.23.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+    "accelerate>=1.0.0",
+    "diffsynth>=2.0.0",
+    "peft>=0.13.0",
+    "safetensors>=0.4.0",
+    "sentencepiece>=0.2.0",
+    "transformers>=4.51.0",
+    "tqdm>=4.66.0",
+]
+
+[project.urls]
+Repository = "http://10.132.11.31:3000/custom_nodes/ComfyUI_RH_SmartPhotoCrafter"
+Upstream = "https://github.com/vivoCameraResearch/SmartPhotoCrafter"
+Model = "https://huggingface.co/katelyn2333/SmartPhotoCrafter"
+
+[tool.comfy]
+PublisherId = "gluttony10"
+DisplayName = "ComfyUI_RH_SmartPhotoCrafter"
+Icon = ""
+includes = []
